@@ -52,7 +52,6 @@ The program that almost made me give up was Inheritance, where we had to create 
 
 ## What I Learned in Each Topic
 
-Write one short reflection for every Topic tile in Hurtado, in the same order. Use the same three bullets each time.
 
 ### Topic 1: Java Basics
 - **What I learned:** I learned the basics of Java, such as variables, data types, operators, and getting input from users. I also learned how to display information and perform simple calculations using a program.
