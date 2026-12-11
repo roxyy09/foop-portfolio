@@ -1,6 +1,6 @@
-# [Your Full Name]: FOOP Portfolio
+# [Roxy Faye M. Gonzalgo]: FOOP Portfolio
 
-> One short line about you. Example: Grade 12 Pre-CS learner who likes solving problems with Java.
+> Grade 12 Pre-CS learner who strives to learn more about the programming world, slowly but surely.
 
 **School:** Ateneo de Davao University Senior High School
 **Course:** Fundamentals of Object-Oriented Programming (Java)
@@ -10,7 +10,7 @@
 
 ## About Me
 
-Hi! I'm **[your first name]**. In two or three sentences, tell the reader who you are and what you hope to take in college.
+Hi! I'm **[Roxy]**. I am a grade 12 student taking Pre-CS. I hope to take Information Technology in college. I am still learning and exploring the world of programming, and even though I struggle with it, I try my best to understand them and to improve my skills.
 
 ---
 
@@ -38,8 +38,8 @@ Hi! I'm **[your first name]**. In two or three sentences, tell the reader who yo
 ## My Journey in Pre-CS
 
 ### Before and after
-Before this strand, I thought programming was ...
-Now, programming for me is ...
+Before this strand, I thought programming was going to be difficult because of how complex it is, and you have to memorize lots of codes and know how each one works. 
+Now, programming for me is still quite difficult, especially when it comes to understanding certain topics and having to fix errors in the code, but I realized that it takes patience and a lot of practice to really understand how programming works. But I can say that I've learned things that I haven't before and it helped me to understand programming a bit more.  
 
 ### The program I'm proudest of
 ...
@@ -83,10 +83,9 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ## Final Reflection
 
 ### Did Pre-CS help me choose my college course?
-Am I more sure or less sure about taking CS or IT? Did I start thinking about another course? Why?
-...
+Pre-CS helped me to understand more on how programming works. But honestly, I'm still deciding if I really want to take Information Technology or not. There are times when I enjoy coding of course, but there are also those times when I found it difficult, and it made me question if this is really the right path for me. I might explore more before making my decision. But for now, I want to keep learning and giving myself more time to figure out (to change). I hope that through more experiences, I'll be able to figure out which path is right for me.   
 
 > There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
-...
+To be patient with yourself and don't expect to understand everything right away. Programming can be difficult and confusing, especially if you don't know how it works yet, especially the times when your code doesn't work no matter how many times you try to fix it. But despite that, don't be afraid to make mistakes because they are part of learning. I hope you don't compare yourself to others because we all learn at different paces. I know that if you just stay consistent, you'll eventually get the results you wanted.
