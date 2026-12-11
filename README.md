@@ -1,4 +1,4 @@
-# [Roxy Faye M. Gonzalgo]: FOOP Portfolio
+# Roxy Faye M. Gonzalgo: FOOP Portfolio
 
 > Grade 12 Pre-CS learner who strives to learn more about the programming world, slowly but surely.
 
@@ -10,7 +10,7 @@
 
 ## About Me
 
-Hi! I'm **[Roxy]**. I am a grade 12 student taking Pre-CS. I hope to take Information Technology in college. I am still learning and exploring the world of programming, and even though I struggle with it, I try my best to understand them and to improve my skills.
+Hi! I'm **Roxy**. I am a grade 12 student taking Pre-CS. I hope to take Information Technology in college. I am still learning and exploring the world of programming, and even though I struggle with it, I try my best to understand them and to improve my skills.
 
 ---
 
