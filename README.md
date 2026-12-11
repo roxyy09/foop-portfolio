@@ -39,6 +39,7 @@ Hi! I'm **[Roxy]**. I am a grade 12 student taking Pre-CS. I hope to take Inform
 
 ### Before and after
 Before this strand, I thought programming was going to be difficult because of how complex it is, and you have to memorize lots of codes and know how each one works. 
+
 Now, programming for me is still quite difficult, especially when it comes to understanding certain topics and having to fix errors in the code, but I realized that it takes patience and a lot of practice to really understand how programming works. But I can say that I've learned things that I haven't before and it helped me to understand programming a bit more.  
 
 ### The program I'm proudest of
