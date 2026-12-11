@@ -85,7 +85,6 @@ The program that almost made me give up was Inheritance, where we had to create 
 ### Did Pre-CS help me choose my college course?
 Pre-CS helped me to understand more on how programming works. But honestly, I'm still deciding if I really want to take Information Technology or not. There are times when I enjoy coding of course, but there are also those times where I find it difficult, and it made me question if this is really the right path for me. I might explore more before making my decision. Even though I am still unsure, I still want to pursue this course if possible. I hope that with more practice and experience, I can improve my skills and be more confident in choosing this path.
 
-> There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
 To be patient with yourself and don't expect to understand everything right away. Programming can be difficult and confusing, especially if you don't know how it works yet, especially the times when your code doesn't work no matter how many times you try to fix it. But despite that, don't be afraid to make mistakes because they are part of learning. I hope you don't compare yourself to others because we all learn at different paces. I know that if you just stay consistent, you'll eventually get the results you wanted.
